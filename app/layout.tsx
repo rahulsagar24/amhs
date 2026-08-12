@@ -3,8 +3,9 @@ import "@/app/globals.css";
 import type { Metadata, Viewport } from "next";
 import { Fraunces, Inter } from "next/font/google";
 
-import { Header } from "@/components/site/header";
 import { Footer } from "@/components/site/footer";
+import { Header } from "@/components/site/header";
+import { ThemeProvider } from "@/components/theme-provider";
 import { site } from "@/lib/site";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
@@ -66,21 +67,28 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={`${inter.variable} ${fraunces.variable}`}>
-      <body className="min-h-screen bg-background font-sans text-foreground dark antialiased">
-        <a
-          href="#main"
-          className="sr-only z-[60] rounded-none bg-primary p-2 text-primary-foreground focus:not-sr-only focus:fixed focus:top-2 focus:left-2"
-        >
-          Skip to content
-        </a>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-        />
-        <Header />
-        <main id="main">{children}</main>
-        <Footer />
-      </body>
+      <ThemeProvider
+        attribute="class"
+        defaultTheme="system"
+        enableSystem
+        disableTransitionOnChange
+      >
+        <body className="min-h-screen bg-background font-sans text-foreground antialiased">
+          <a
+            href="#main"
+            className="sr-only z-[60] rounded-none bg-primary p-2 text-primary-foreground focus:not-sr-only focus:fixed focus:top-2 focus:left-2"
+          >
+            Skip to content
+          </a>
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          />
+          <Header />
+          <main id="main">{children}</main>
+          <Footer />
+        </body>
+      </ThemeProvider>
     </html>
   );
 }

@@ -4,7 +4,6 @@ import { Reveal, Stagger, staggerItem } from "@/components/site/motion";
 import { SectionHeading } from "@/components/site/section";
 import { Button } from "@/components/ui/button";
 import { site } from "@/lib/site";
-import { motion } from "motion/react";
 import {
   ClockIcon,
   MailIcon,
@@ -13,6 +12,7 @@ import {
   PhoneIcon,
   SendIcon,
 } from "lucide-react";
+import { motion } from "motion/react";
 
 const details = [
   {
@@ -123,7 +123,7 @@ export function Contact() {
                   />
                 }
                 size="lg"
-                className="h-11 bg-primary-foreground px-6 text-sm text-primary hover:bg-primary-foreground/90"
+                className="h-11 relative z-10 bg-primary-foreground px-6 text-sm text-primary hover:bg-primary-foreground/90"
               >
                 <NavigationIcon /> Open in Google Maps
               </Button>

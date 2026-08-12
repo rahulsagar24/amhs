@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 
 import { Logo } from "@/components/site/logo";
+import { ThemeDropdown } from "@/components/theme-dropdown";
 import { Button } from "@/components/ui/button";
 import { navLinks, site } from "@/lib/site";
 import { cn } from "@/lib/utils";
@@ -82,6 +83,7 @@ export function Header() {
         </nav>
 
         <div className="ml-auto flex items-center gap-2 lg:ml-4">
+          <ThemeDropdown />
           <Button
             render={<a href={site.phoneHref} />}
             variant="ghost"
@@ -159,15 +161,15 @@ export function Header() {
                 </ul>
               </nav>
               <div className="mt-auto flex flex-col gap-2">
+                <Button render={<a href={site.phoneHref} />} variant="outline">
+                  <PhoneIcon /> {site.phone}
+                </Button>
                 <Button
                   render={
                     <a href="#admissions" onClick={() => setOpen(false)} />
                   }
                 >
                   Enquire Now
-                </Button>
-                <Button render={<a href={site.phoneHref} />} variant="outline">
-                  <PhoneIcon /> {site.phone}
                 </Button>
               </div>
             </motion.div>
