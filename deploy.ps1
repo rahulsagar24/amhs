@@ -1,0 +1,1 @@
+bun run build; if ($LASTEXITCODE -eq 0) { bun start }
