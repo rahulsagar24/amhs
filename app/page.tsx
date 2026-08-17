@@ -1,7 +1,6 @@
 import { Academics } from "@/components/site/academics";
 import { About } from "@/components/site/about";
 import { Admissions } from "@/components/site/admissions";
-// import { Classes } from "@/components/site/classes";
 import { Contact } from "@/components/site/contact";
 import { Facilities } from "@/components/site/facilities";
 import { Gallery } from "@/components/site/gallery";
@@ -16,7 +15,6 @@ export default function Home() {
       <Stats />
       <About />
       <Academics />
-      {/* <Classes /> */}
       <Why />
       <Facilities />
       <Gallery />
