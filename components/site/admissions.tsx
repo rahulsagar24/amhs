@@ -5,6 +5,12 @@ import { useState } from "react";
 import { Reveal } from "@/components/site/motion";
 import { Photo } from "@/components/site/photo";
 import { SectionHeading } from "@/components/site/section";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -32,6 +38,28 @@ const classOptions = [
   "Class 8",
   "Class 9",
   "Class 10",
+];
+
+const faqs = [
+  {
+    question: "Which classes can apply?",
+    answer:
+      "Admissions are available from Nursery through Class X, subject to seat availability.",
+  },
+  {
+    question: "What is the first step?",
+    answer:
+      "Call the school office, visit the school, or send an enquiry here. The office will guide you through the next steps.",
+  },
+  {
+    question: "Which curriculum does the school follow?",
+    answer:
+      "Alpha Model High School follows the SSC (Secondary School Certificate) Board curriculum.",
+  },
+  {
+    question: "When can I contact the school?",
+    answer: `The school office is available ${site.hours}, Monday to Sunday. Call or WhatsApp for current seat availability and admission details.`,
+  },
 ];
 
 const initialForm = { name: "", phone: "", email: "", class: "", message: "" };
@@ -124,7 +152,7 @@ export function Admissions() {
               src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=85"
               alt="Teacher helping students during a classroom lesson"
               placeholderLabel="Admissions and learning"
-              className="mt-8 aspect-[3/2]"
+              className="mt-8 aspect-3/2"
             />
           </Reveal>
           <Reveal delay={0.2}>
@@ -198,7 +226,7 @@ export function Admissions() {
                   className="mt-6 grid gap-4"
                 >
                   <div className="grid gap-2">
-                    <Label htmlFor="name">Parent / student name *</Label>
+                    <Label htmlFor="name">Parent / Student name *</Label>
                     <Input
                       id="name"
                       value={form.name}
@@ -224,7 +252,7 @@ export function Admissions() {
                       <Label htmlFor="phone">Phone *</Label>
                       <Input
                         id="phone"
-                        type="tel"
+                        type="number"
                         inputMode="numeric"
                         value={form.phone}
                         onChange={set("phone")}
@@ -358,6 +386,29 @@ export function Admissions() {
             )}
           </div>
         </Reveal>
+      </div>
+
+      <div className="mx-auto mt-20 max-w-3xl px-4 sm:px-6 sm:mt-28">
+        <SectionHeading
+          eyebrow="Before you enquire"
+          title="Common questions, answered clearly"
+          description="If you still need help, call the school office and we will guide you through the details."
+          className="mx-auto text-center"
+        />
+        <Accordion className="mt-8 border-y border-border">
+          {faqs.map((faq, index) => (
+            <AccordionItem key={faq.question} value={`faq-${index}`}>
+              <AccordionTrigger className="py-5 text-sm">
+                {faq.question}
+              </AccordionTrigger>
+              <AccordionContent>
+                <p className="pb-2 text-sm/relaxed text-muted-foreground">
+                  {faq.answer}
+                </p>
+              </AccordionContent>
+            </AccordionItem>
+          ))}
+        </Accordion>
       </div>
     </section>
   );

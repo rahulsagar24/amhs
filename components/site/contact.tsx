@@ -105,7 +105,7 @@ export function Contact() {
             <div className="relative flex min-h-64 flex-col items-center justify-center gap-4 overflow-hidden bg-primary p-8 text-center text-primary-foreground">
               <div
                 aria-hidden
-                className="absolute inset-0 opacity-10 [background-image:linear-gradient(to_right,currentColor_1px,transparent_1px),linear-gradient(to_bottom,currentColor_1px,transparent_1px)] [background-size:40px_40px]"
+                className="absolute inset-0 opacity-10 bg-[linear-gradient(to_right,currentColor_1px,transparent_1px),linear-gradient(to_bottom,currentColor_1px,transparent_1px)] bg-size-[40px_40px]"
               />
               <MapPinIcon className="size-8" aria-hidden />
               <p className="max-w-xs text-sm/relaxed text-primary-foreground/80">

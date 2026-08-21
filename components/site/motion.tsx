@@ -26,12 +26,12 @@ export function Reveal({
   className,
   delay = 0,
   y = 24,
-}: {
+}: Readonly<{
   children: React.ReactNode;
   className?: string;
   delay?: number;
   y?: number;
-}) {
+}>) {
   return (
     <motion.div
       initial="hidden"
@@ -53,11 +53,11 @@ export function Stagger({
   children,
   className,
   stagger = 0.1,
-}: {
+}: Readonly<{
   children: React.ReactNode;
   className?: string;
   stagger?: number;
-}) {
+}>) {
   return (
     <motion.div
       initial="hidden"
@@ -84,12 +84,12 @@ export function Counter({
   prefix = "",
   suffix = "",
   className,
-}: {
+}: Readonly<{
   to: number;
   prefix?: string;
   suffix?: string;
   className?: string;
-}) {
+}>) {
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, margin: "-40px" });
   const value = useMotionValue(0);

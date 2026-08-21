@@ -8,23 +8,23 @@ export function PhotoPlaceholder({
   label,
   className,
   iconClassName,
-}: {
+}: Readonly<{
   label: string;
   className?: string;
   iconClassName?: string;
-}) {
+}>) {
   return (
     <div
       role="img"
       aria-label={`${label} — placeholder for school photograph`}
       className={cn(
-        "relative flex aspect-[4/3] w-full items-center justify-center overflow-hidden bg-gradient-to-br from-primary to-primary-foreground/20 text-primary-foreground",
+        "relative flex aspect-4/3 w-full items-center justify-center overflow-hidden bg-linear-to-br from-primary to-primary-foreground/20 text-primary-foreground",
         className,
       )}
     >
       <div
         aria-hidden
-        className="absolute inset-0 opacity-10 [background-image:linear-gradient(to_right,currentColor_1px,transparent_1px),linear-gradient(to_bottom,currentColor_1px,transparent_1px)] [background-size:32px_32px]"
+        className="absolute inset-0 opacity-10 bg-[linear-gradient(to_right,currentColor_1px,transparent_1px),linear-gradient(to_bottom,currentColor_1px,transparent_1px)] bg-size-[32px_32px]"
       />
       <div className="relative flex flex-col items-center gap-3 p-6 text-center">
         <ImageIcon className={cn("size-10", iconClassName)} aria-hidden />

@@ -1,7 +1,7 @@
 "use client";
 
-import { Photo } from "@/components/site/photo";
 import { Stagger, staggerItem } from "@/components/site/motion";
+import { Photo } from "@/components/site/photo";
 import { SectionHeading } from "@/components/site/section";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { motion } from "motion/react";
@@ -49,7 +49,7 @@ export function Facilities() {
         >
           {experiences.map((item) => (
             <motion.div key={item.title} variants={staggerItem}>
-              <Card className="h-full overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-foreground/5">
+              <Card className="h-full overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-foreground/5 pt-0">
                 <Photo
                   src={item.src}
                   alt={item.photo}

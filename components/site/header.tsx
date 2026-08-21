@@ -11,7 +11,7 @@ import { navLinks, site } from "@/lib/site";
 import { cn } from "@/lib/utils";
 import { MenuIcon, PhoneIcon, XIcon } from "lucide-react";
 
-function NavList({ onNavigate }: { onNavigate?: () => void }) {
+function NavList({ onNavigate }: Readonly<{ onNavigate?: () => void }>) {
   return (
     <>
       {navLinks.map((link) => (

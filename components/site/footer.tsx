@@ -1,9 +1,9 @@
 import { Logo } from "@/components/site/logo";
-import { site, navLinks } from "@/lib/site";
+import { navLinks, site } from "@/lib/site";
 import { ClockIcon, MailIcon, MapPinIcon, PhoneIcon } from "lucide-react";
 
 // lucide dropped brand icons; inline SVGs, swap for real logo links later
-function InstagramGlyph({ className }: { className?: string }) {
+function InstagramGlyph({ className }: Readonly<{ className?: string }>) {
   return (
     <svg
       viewBox="0 0 24 24"
@@ -22,7 +22,7 @@ function InstagramGlyph({ className }: { className?: string }) {
   );
 }
 
-function FacebookGlyph({ className }: { className?: string }) {
+function FacebookGlyph({ className }: Readonly<{ className?: string }>) {
   return (
     <svg
       viewBox="0 0 24 24"

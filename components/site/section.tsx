@@ -8,13 +8,13 @@ export function SectionHeading({
   description,
   className,
   dark = false,
-}: {
+}: Readonly<{
   eyebrow: string;
   title: string;
   description?: string;
   className?: string;
   dark?: boolean;
-}) {
+}>) {
   return (
     <div className={cn("max-w-2xl", className)}>
       <Reveal>

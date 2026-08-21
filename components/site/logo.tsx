@@ -6,10 +6,10 @@ import { cn } from "@/lib/utils";
 export function Logo({
   className,
   inverted = false,
-}: {
+}: Readonly<{
   className?: string;
   inverted?: boolean;
-}) {
+}>) {
   return (
     <span
       className={cn(

@@ -20,7 +20,6 @@ export const navLinks = [
   { label: "Home", href: "#home" },
   { label: "About", href: "#about" },
   { label: "Academics", href: "#academics" },
-  // { label: "Classes", href: "#classes" },
   { label: "Facilities", href: "#facilities" },
   { label: "Gallery", href: "#gallery" },
   { label: "Admissions", href: "#admissions" },

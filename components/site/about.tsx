@@ -44,7 +44,7 @@ export function About() {
             src="https://images.unsplash.com/photo-1560785496-3c9d27877182?auto=format&fit=crop&w=1200&q=85"
             alt="Students learning together in a bright school classroom"
             placeholderLabel="School community"
-            className="aspect-[4/3]"
+            className="aspect-4/3"
           />
         </Reveal>
 

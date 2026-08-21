@@ -76,7 +76,7 @@ export default function RootLayout({
         <body className="min-h-screen bg-background font-sans text-foreground antialiased">
           <a
             href="#main"
-            className="sr-only z-[60] rounded-none bg-primary p-2 text-primary-foreground focus:not-sr-only focus:fixed focus:top-2 focus:left-2"
+            className="sr-only z-60 rounded-none bg-primary p-2 text-primary-foreground focus:not-sr-only focus:fixed focus:top-2 focus:left-2"
           >
             Skip to content
           </a>

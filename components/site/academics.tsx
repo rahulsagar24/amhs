@@ -89,7 +89,7 @@ export function Academics() {
   );
 }
 
-function StageCard({ stage }: { stage: (typeof stages)[number] }) {
+function StageCard({ stage }: Readonly<{ stage: (typeof stages)[number] }>) {
   return (
     <motion.div variants={staggerItem}>
       <Card className="h-full transition-shadow hover:shadow-lg hover:shadow-foreground/5">

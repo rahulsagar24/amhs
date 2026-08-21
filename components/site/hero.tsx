@@ -37,7 +37,7 @@ export function Hero() {
     >
       <div
         aria-hidden
-        className="absolute inset-0 -z-10 opacity-[0.06] [background-image:linear-gradient(to_right,currentColor_1px,transparent_1px),linear-gradient(to_bottom,currentColor_1px,transparent_1px)] [background-size:56px_56px]"
+        className="absolute inset-0 -z-10 opacity-[0.06] bg-[linear-gradient(to_right,currentColor_1px,transparent_1px),linear-gradient(to_bottom,currentColor_1px,transparent_1px)] bg-size-[56px_56px]"
       />
       <motion.div
         aria-hidden

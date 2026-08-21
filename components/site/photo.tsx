@@ -13,17 +13,19 @@ export function Photo({
   className,
   placeholderLabel,
   sizes = "(max-width: 768px) 100vw, 50vw",
-}: {
+}: Readonly<{
   src: string;
   alt: string;
   className?: string;
   placeholderLabel?: string;
   sizes?: string;
-}) {
+}>) {
   const [failed, setFailed] = useState(false);
 
   if (failed) {
-    return <PhotoPlaceholder label={placeholderLabel ?? alt} className={className} />;
+    return (
+      <PhotoPlaceholder label={placeholderLabel ?? alt} className={className} />
+    );
   }
 
   return (

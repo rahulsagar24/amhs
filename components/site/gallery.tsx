@@ -14,11 +14,31 @@ import {
 import { motion } from "motion/react";
 
 const photos = [
-  { label: "Morning assembly", span: "aspect-[3/4]", src: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1000&q=85" },
-  { label: "Classroom learning", span: "aspect-square", src: "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=85" },
-  { label: "School campus", span: "aspect-[4/3]", src: "https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=1000&q=85" },
-  { label: "Students at play", span: "aspect-[3/4]", src: "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=1000&q=85" },
-  { label: "Creative learning", span: "aspect-square", src: "https://images.unsplash.com/photo-1564399579883-451a5d44ec08?auto=format&fit=crop&w=1000&q=85" },
+  {
+    label: "Morning assembly",
+    span: "aspect-[3/4]",
+    src: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1000&q=85",
+  },
+  {
+    label: "Classroom learning",
+    span: "aspect-square",
+    src: "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=85",
+  },
+  {
+    label: "School campus",
+    span: "aspect-[4/3]",
+    src: "https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=1000&q=85",
+  },
+  {
+    label: "Students at play",
+    span: "aspect-[3/4]",
+    src: "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=1000&q=85",
+  },
+  {
+    label: "Creative learning",
+    span: "aspect-square",
+    src: "https://images.unsplash.com/photo-1564399579883-451a5d44ec08?auto=format&fit=crop&w=1000&q=85",
+  },
 ];
 
 export function Gallery() {
@@ -39,7 +59,7 @@ export function Gallery() {
         />
 
         <Stagger
-          className="mt-14 columns-2 gap-4 space-y-4 md:columns-3 [&>*]:break-inside-avoid"
+          className="mt-14 columns-2 gap-4 space-y-4 md:columns-3 *:break-inside-avoid"
           stagger={0.06}
         >
           {photos.map((photo, i) => (
@@ -73,7 +93,7 @@ export function Gallery() {
                   src={photos[active].src}
                   alt={photos[active].label}
                   placeholderLabel={photos[active].label}
-                  className="aspect-[4/3]"
+                  className="aspect-4/3"
                   sizes="(min-width: 768px) 50vw, 100vw"
                 />
                 <div className="px-4 pb-4">
